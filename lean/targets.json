@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010133-C63F-RectifiableLemniscatePathToUnitCircle",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6c26ac0dd6137b772301ae49369874438ea2920a3cdf3bb4d0ce66431d4870f7",
+      "source": {
+        "revision": "f23f9fa63fc04f6fa300455d569d6ec8ff69d271",
+        "path": "README.md",
+        "sha256": "bcaf5886ceda36a639f075c0cc6047bbed3a0235288446f88d0976372903600e",
+        "authors": [
+          "J. Clunie",
+          "E. Netanyahu"
+        ],
+        "locator": "Pendyala, arXiv:2606.19178v1, Proposition 9.7, pp. 31–32, the construction of a rectifiable exit for each polynomial. Hayman’s Problem 4.22 credits Clunie and Netanyahu with existence by personal communication.",
+        "prior_credit": "Hayman records the result as a personal communication by Clunie and Netanyahu. Pendyala gives a written proof that constructs a rectifiable path and provides a linear length bound. / Hayman 将存在性结果记为 Clunie 和 Netanyahu 的私人通信。Pendyala 给出书面证明，构造可求长路径并给出线性长度上界。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$ and every $f\\in\\mathcal P_n$, there exists a rectifiable path in $E_f$ from the origin to the unit circle.",
+          "title": "Clunie and Netanyahu’s path existence result for polynomial unit sublevel sets",
+          "value": "This proposition states when the family of rectifiable paths defining the shortest-path infimum is nonempty. It records the existence consequence of the quantitative construction."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$ 和每个 $f\\in\\mathcal P_n$，在 $E_f$ 中都存在一条从原点到单位圆的可求长路径。",
+          "title": "Clunie 和 Netanyahu 关于多项式单位次水平集内路径存在性的结果",
+          "value": "这一命题明确给出最短长度下确界所用路径族的非空性，并记录定量构造所推出的存在性。"
+        }
+      }
+    }
+  }
 }
